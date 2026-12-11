@@ -6,8 +6,11 @@ permalink: /publication/2025-01-10-ethical-llms
 excerpt: 'This study examines ethical challenges in LLM deployment, including bias mitigation and privacy concerns, proposing a framework for responsible AI integration.'
 date: 2025-01-10
 venue: 'Advances in Neural Information Processing Systems 37 (NeurIPS 2024)'
+code_status: 'not_released'
 slidesurl: 'http://yourwebsite.com/files/slides-ethical-llms.pdf'
 paperurl: 'http://yourwebsite.com/files/paper-ethical-llms.pdf'
 bibtexurl: 'http://yourwebsite.com/files/bibtex-ethical-llms.bib'
 citation: 'John Smith, et al. (2025). "Ethical Considerations in Deploying LLMs for Real-World Applications." <i>Advances in Neural Information Processing Systems 37 (NeurIPS 2024)</i>.'
 ---
+
+**Code status:** Not open-sourced. There is no public code repository for this paper at this time.
